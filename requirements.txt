@@ -1,0 +1,5 @@
+# Core inference dependency — must be compiled with CUDA support.
+# Install with:
+#   set CMAKE_ARGS=-DGGML_CUDA=on
+#   pip install llama-cpp-python
+llama-cpp-python>=0.2.0
